@@ -1,0 +1,6 @@
+Options -Indexes
+
+RewriteEngine On
+
+# /images/photoid.jpg|png|gif|webp|... -> photo.php  (query string حفظ می‌شود)
+RewriteRule ^images/[A-Za-z0-9]+\.[A-Za-z0-9]+$ photo.php [L,QSA]
